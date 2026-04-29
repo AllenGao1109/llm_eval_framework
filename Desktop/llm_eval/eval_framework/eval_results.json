@@ -1,0 +1,50 @@
+{
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "overall_score": 0.8200680272108842,
+    "mean_latency_s": 1.268734693877551,
+    "mean_tokens_per_sec": 24.906122448979595,
+    "total_eval_time_s": 62.221999168395996,
+    "scores_by_category": {
+      "instruction_following": 0.8888888888888888,
+      "hallucination": 0.925,
+      "reasoning": 0.64
+    },
+    "scores_by_subcategory": {
+      "format_json": 1.0,
+      "format_bullets": 1.0,
+      "length_constraint": 0.8666666666666666,
+      "content_constraint": 0.6,
+      "case_constraint": 1.0,
+      "grounded_qa": 0.925,
+      "arithmetic": 0.8,
+      "logic": 0.32
+    },
+    "model_profile": {
+      "parameters": 45
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "overall_score": 0.8629251700680272,
+    "mean_latency_s": 3.1328,
+    "mean_tokens_per_sec": 10.87612244897959,
+    "total_eval_time_s": 153.5555579662323,
+    "scores_by_category": {
+      "instruction_following": 0.9166666666666666,
+      "hallucination": 0.8883333333333333,
+      "reasoning": 0.76
+    },
+    "scores_by_subcategory": {
+      "format_json": 1.0,
+      "format_bullets": 1.0,
+      "length_constraint": 0.9,
+      "content_constraint": 0.7,
+      "case_constraint": 1.0,
+      "grounded_qa": 0.8883333333333333,
+      "arithmetic": 0.9,
+      "logic": 0.4800000000000001
+    },
+    "model_profile": {
+      "parameters": 45
+    }
+  }
+}
